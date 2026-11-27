@@ -28,7 +28,7 @@ sections:
       - name: "README.md"
         url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lab-series/README.md
   - name: "lectures"
-    files: 10
+    files: 18
     entries:
       - name: "01_intro-what-is-dl/"
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/01_intro-what-is-dl
@@ -80,3 +80,43 @@ sections:
           - name: "slides.html"
             url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04b_residual-connections/slides.html
             view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04b_residual-connections/slides.html
+      - name: "05_sequence-data-language-modelling/"
+        url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/05_sequence-data-language-modelling
+        files: 2
+        entries:
+          - name: "handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/05_sequence-data-language-modelling/handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/05_sequence-data-language-modelling/handout.html
+          - name: "slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/05_sequence-data-language-modelling/slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/05_sequence-data-language-modelling/slides.html
+      - name: "06_recurrence-rnns/"
+        url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/06_recurrence-rnns
+        files: 2
+        entries:
+          - name: "handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/handout.html
+          - name: "slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/slides.html
+      - name: "07_transformers-attention/"
+        url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/07_transformers-attention
+        files: 2
+        entries:
+          - name: "handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/handout.html
+          - name: "slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/slides.html
+      - name: "08_transformers-architecture/"
+        url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/08_transformers-architecture
+        files: 2
+        entries:
+          - name: "handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/handout.html
+          - name: "slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/slides.html

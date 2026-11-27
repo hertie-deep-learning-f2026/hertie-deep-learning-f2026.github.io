@@ -6,11 +6,19 @@ kind: lecture
 number: 7
 date: 2026-11-28T13:30:00
 sort_at: 2026-11-28T13:30:00
+released_at: 2026-11-28T00:46:11
 title: "Lecture 7"
 subtitle: "S7 · Transformers I: attention"
 location: "Room 3.30, Hertie School, Friedrichstraße 180"
 tabs: [lecture]
-unreleased: true
-links: []
+links:
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/handout.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/handout.html
+      name: "handout.html"
+      section: "lecture"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/slides.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/slides.html
+      name: "slides.html"
+      section: "lecture"
 ---
-_**Materials for lecture 7 are not yet released** - they will appear in [`materials/lectures/07_transformers-attention`](https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures) when they are._
+
