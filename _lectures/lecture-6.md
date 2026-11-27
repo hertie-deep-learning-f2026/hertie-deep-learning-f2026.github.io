@@ -4,13 +4,13 @@
 # semester-config/schedule.yml (dates, titles) or its org structure (what released).
 kind: lecture
 number: 6
-date: 2026-11-28T13:30:00
-sort_at: 2026-11-28T13:30:00
+date: 2026-11-28T11:00:00
+sort_at: 2026-11-28T11:00:00
 title: "Lecture 6"
-subtitle: "S6 · Transformer block"
+subtitle: "S6 · Recurrence: RNNs"
 location: "Room 3.30, Hertie School, Friedrichstraße 180"
 tabs: [lecture]
-no_materials: true
+unreleased: true
 links: []
 ---
-
+_**Materials for lecture 6 are not yet released** - they will appear in [`materials/lectures/06_recurrence-rnns`](https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures) when they are._

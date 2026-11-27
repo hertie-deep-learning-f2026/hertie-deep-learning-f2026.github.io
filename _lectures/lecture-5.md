@@ -7,10 +7,10 @@ number: 5
 date: 2026-11-28T10:00:00
 sort_at: 2026-11-28T10:00:00
 title: "Lecture 5"
-subtitle: "S5 · Sequences to attention"
+subtitle: "S5 · Sequence data and language modelling"
 location: "Room 3.30, Hertie School, Friedrichstraße 180"
 tabs: [lecture]
-no_materials: true
+unreleased: true
 links: []
 ---
-
+_**Materials for lecture 5 are not yet released** - they will appear in [`materials/lectures/05_sequence-data-language-modelling`](https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures) when they are._
