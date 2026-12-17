@@ -12,13 +12,13 @@ subtitle: "S6 · Recurrence: RNNs"
 location: "Room 3.30, Hertie School, Friedrichstraße 180"
 tabs: [lecture]
 links:
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/handout.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/handout.html
-      name: "handout.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/1-slides.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/1-slides.html
+      name: "1-slides.html"
       section: "lecture"
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/slides.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/slides.html
-      name: "slides.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/2-handout.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/2-handout.html
+      name: "2-handout.html"
       section: "lecture"
 ---
 

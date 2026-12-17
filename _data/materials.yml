@@ -94,12 +94,12 @@ sections:
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/06_recurrence-rnns
         files: 2
         entries:
-          - name: "handout.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/handout.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/handout.html
-          - name: "slides.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/slides.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/slides.html
+          - name: "1-slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/1-slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/1-slides.html
+          - name: "2-handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/06_recurrence-rnns/2-handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/06_recurrence-rnns/2-handout.html
       - name: "07_transformers-attention/"
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/07_transformers-attention
         files: 2
