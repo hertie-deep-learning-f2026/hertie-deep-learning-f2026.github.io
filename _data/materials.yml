@@ -54,12 +54,12 @@ sections:
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/03_engine-training
         files: 2
         entries:
-          - name: "handout.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/03_engine-training/handout.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/03_engine-training/handout.html
-          - name: "slides.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/03_engine-training/slides.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/03_engine-training/slides.html
+          - name: "1-slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/03_engine-training/1-slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/03_engine-training/1-slides.html
+          - name: "2-handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/03_engine-training/2-handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/03_engine-training/2-handout.html
       - name: "04_spatial-data-cnns/"
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/04_spatial-data-cnns
         files: 2
