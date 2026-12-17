@@ -84,12 +84,12 @@ sections:
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/05_sequence-data-language-modelling
         files: 2
         entries:
-          - name: "handout.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/05_sequence-data-language-modelling/handout.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/05_sequence-data-language-modelling/handout.html
-          - name: "slides.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/05_sequence-data-language-modelling/slides.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/05_sequence-data-language-modelling/slides.html
+          - name: "1-slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/05_sequence-data-language-modelling/1-slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/05_sequence-data-language-modelling/1-slides.html
+          - name: "2-handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/05_sequence-data-language-modelling/2-handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/05_sequence-data-language-modelling/2-handout.html
       - name: "06_recurrence-rnns/"
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/06_recurrence-rnns
         files: 2
