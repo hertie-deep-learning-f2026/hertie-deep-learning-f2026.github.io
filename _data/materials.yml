@@ -44,12 +44,12 @@ sections:
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/02_engine-inference
         files: 2
         entries:
-          - name: "handout.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/02_engine-inference/handout.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/02_engine-inference/handout.html
-          - name: "slides.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/02_engine-inference/slides.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/02_engine-inference/slides.html
+          - name: "1-slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/02_engine-inference/1-slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/02_engine-inference/1-slides.html
+          - name: "2-handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/02_engine-inference/2-handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/02_engine-inference/2-handout.html
       - name: "03_engine-training/"
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/03_engine-training
         files: 2
