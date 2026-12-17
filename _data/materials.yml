@@ -104,12 +104,12 @@ sections:
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/07_transformers-attention
         files: 2
         entries:
-          - name: "handout.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/handout.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/handout.html
-          - name: "slides.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/slides.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/slides.html
+          - name: "1-slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/1-slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/1-slides.html
+          - name: "2-handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/07_transformers-attention/2-handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/07_transformers-attention/2-handout.html
       - name: "08_transformers-architecture/"
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/08_transformers-architecture
         files: 2
