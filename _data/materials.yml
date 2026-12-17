@@ -114,9 +114,9 @@ sections:
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/08_transformers-architecture
         files: 2
         entries:
-          - name: "handout.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/handout.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/handout.html
-          - name: "slides.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/slides.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/slides.html
+          - name: "1-slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/1-slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/1-slides.html
+          - name: "2-handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/2-handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/2-handout.html

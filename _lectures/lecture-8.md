@@ -12,13 +12,13 @@ subtitle: "S8 · Transformers II: the architecture"
 location: "Room 3.30, Hertie School, Friedrichstraße 180"
 tabs: [lecture]
 links:
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/handout.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/handout.html
-      name: "handout.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/1-slides.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/1-slides.html
+      name: "1-slides.html"
       section: "lecture"
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/slides.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/slides.html
-      name: "slides.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/08_transformers-architecture/2-handout.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/08_transformers-architecture/2-handout.html
+      name: "2-handout.html"
       section: "lecture"
 ---
 
