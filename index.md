@@ -28,6 +28,7 @@ Fair warning: this workshop will **move fast** and aims to cover a lot of ground
 
 **Slides and handouts**
 
+- **Start with the slides.** The handout is optional: use it to catch up on a session you missed or to go deeper.
 - These go up before each session.
 - A handout is the slides plus a full written explanation of each one.
 - Reading the handout/slides beforehand is, of course, the best preparation you can do, but it is not required or expected - the workshop is self-contained and requires no mandatory preparation.
