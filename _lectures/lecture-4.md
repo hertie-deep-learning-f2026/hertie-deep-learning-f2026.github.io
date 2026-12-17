@@ -12,13 +12,13 @@ subtitle: "S4 · Spatial data and CNNs"
 location: "Room 3.30, Hertie School, Friedrichstraße 180"
 tabs: [lecture]
 links:
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/handout.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/handout.html
-      name: "handout.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/1-slides.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/1-slides.html
+      name: "1-slides.html"
       section: "lecture"
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/slides.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/slides.html
-      name: "slides.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/2-handout.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/2-handout.html
+      name: "2-handout.html"
       section: "lecture"
 ---
 

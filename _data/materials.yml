@@ -64,12 +64,12 @@ sections:
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/04_spatial-data-cnns
         files: 2
         entries:
-          - name: "handout.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/handout.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/handout.html
-          - name: "slides.html"
-            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/slides.html
-            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/slides.html
+          - name: "1-slides.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/1-slides.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/1-slides.html
+          - name: "2-handout.html"
+            url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04_spatial-data-cnns/2-handout.html
+            view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04_spatial-data-cnns/2-handout.html
       - name: "04b_residual-connections/"
         url: https://github.com/hertie-deep-learning-f2026/materials/tree/main/lectures/04b_residual-connections
         files: 2
