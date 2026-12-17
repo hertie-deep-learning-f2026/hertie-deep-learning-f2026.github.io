@@ -13,13 +13,13 @@ location: "Self-study"
 tabs: [lecture]
 off_schedule: true
 links:
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04b_residual-connections/handout.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04b_residual-connections/handout.html
-      name: "handout.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04b_residual-connections/1-slides.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04b_residual-connections/1-slides.html
+      name: "1-slides.html"
       section: "lecture"
-    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04b_residual-connections/slides.html
-      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04b_residual-connections/slides.html
-      name: "slides.html"
+    - url: https://github.com/hertie-deep-learning-f2026/materials/blob/main/lectures/04b_residual-connections/2-handout.html
+      view_url: https://hertie-deep-learning-f2026.github.io/files/materials/lectures/04b_residual-connections/2-handout.html
+      name: "2-handout.html"
       section: "lecture"
 ---
 
